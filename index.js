@@ -1,6 +1,6 @@
 const mongoose=require("mongoose")
 const Events=require("./models/eventsModel")
-const fs=require("fs")
+// const fs=require("fs")
 const express=require("express")
 const {dbConnection}=require("./db/dbConnection")
 const cors= require("cors")
