@@ -11,8 +11,8 @@ const app=express()
 app.use(express.json())
 app.use(cors())
 
-const jsondata=fs.readFileSync("events.json","utf-8")
-const eventsData=JSON.parse(jsondata)
+//const jsondata=fs.readFileSync("events.json","utf-8")
+//const eventsData=JSON.parse(jsondata)
 
 // 
 async function seedData(){
