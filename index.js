@@ -57,7 +57,7 @@ app.get("/events/:eventName",async(req,res)=>{
         if(data){
             res.status(201).json({message:"found event successfully",data})
         }else{
-            res.status(404).json({error:"cant find event"})
+            res.status(404).json({error:"Cant find event please wait"})
         }
        }else{
            res.status(400).json({error:"name cant fetch from url"}) 
@@ -79,7 +79,7 @@ app.get("/events",async(req,res)=>{
         if(data){
             res.status(201).json({message:"found event successfully",data})
         }else{
-            res.status(404).json({error:"cant find event"})
+            res.status(404).json({error:"cant find event details please wait "})
         }
        
     } catch (error) {
